@@ -328,28 +328,28 @@
 		"logo": "https://test.760515.xyz/logo/SBS.png",
 		"name": "SBS",
 		"title": "SBS",
-		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjRhYmY2OWQ2LTRlMDItNGUyZi1iMzAwLTM5ZWYxZjUyYWUyMSIsImlhdCI6MTc5ODgzMDAwMn0.-SmMXRXhitE1qlWG3Y_ZlyPCv_ksDPYuYos6DFLZJbw"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MDIsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjU0ZjljMTIzLTBmMTQtNDQ3YS1iNGJlLTlkYzhmYWQ0MDAzZCIsImlhdCI6MTc5ODg0NDQwMn0.Rb7iG5qVDnfAMwyBYKQInOkGmWyy-RctLW1TX90purI"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS플러스.png",
 		"name": "SBS플러스",
 		"title": "SBS플러스",
-		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2ZTJhMjY3ZS1kNWJkLTQzMzItOWMwNi1hMGJlMDE5YWM2OWEiLCJpYXQiOjE3OTg4MzAwMDV9.Q8ro8s4X6qlJlx_BCa_tGAtUCdeqMvnSjOpTyXgs-qk"]
+		"uris": ["https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MDUsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2MTM5MzgzMi1jMWI2LTRhN2EtOGU5NC0xZjEyOWUxM2I1YTIiLCJpYXQiOjE3OTg4NDQ0MDV9.aMnubsYoRDz74isZo0qXfiRoXFdWxpY1GoZmm2mWD10"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS퍼니.png",
 		"name": "SBS퍼니",
 		"title": "SBS퍼니",
-		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMTEsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImExMWJlNWUwLWYzNTEtNDMwYi05NmI3LTZjZWI0MmMzYTYxNCIsImlhdCI6MTc5ODgzMDAxMX0.dK2D2iqDaOvehneCifjGC7G5yrAphCkuXVnEcndH0Cg"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MTIsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjA2NWM0ZWJkLWQ3NDUtNDIyZS1iYzUxLTBjMzI2NDg0ZTI5MiIsImlhdCI6MTc5ODg0NDQxMn0.z1Ez2wHRGYl-XbbU95AyOHENI6sGsxzQun0mhwl9piU"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS LIFE.png",
 		"name": "SBS LIFE",
 		"title": "SBS LIFE",
-		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMTQsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijg3OTMxMzJmLTRjZWItNDQ3Yi1iYjEyLWNkZTMyYjJlZWY4YiIsImlhdCI6MTc5ODgzMDAxNH0.oSLGDNcQyaOY7qdeicd0iupl50RPtcpXpBHngrnglmk"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MTUsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImFiMDRiZGFjLWFlMzQtNDExYy05NmUwLTgwZGJmMmY4YjExYSIsImlhdCI6MTc5ODg0NDQxNX0.4C3w4NvQnzFkqZ04gUOLcTHJnHkLHldm0mgJnDmUA3o"]
 	},
 	{
 		"group": "한국-지상파",
@@ -363,28 +363,28 @@
 		"logo": "https://test.760515.xyz/logo/SBS골프.png",
 		"name": "SBS골프",
 		"title": "SBS골프",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMjEsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5NDgwZWU0Ny1kZDk5LTRiYmYtOTZjYS00ZTAxYmFhYjRkZDUiLCJpYXQiOjE3OTg4MzAwMjF9.TsodIDxbEtuRFZSo22-QZkfBWDhIeSGH1GLhv-h2vGk"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MjEsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5MWRkMjBlZi0wZTFjLTRmYTEtYmVhOS02NzYwNzAzZGE1OTAiLCJpYXQiOjE3OTg4NDQ0MjF9.dpbgIpH8f7eaDLLkImXhAUK6aT-hj8GWx_ushM0AEmg"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS Golf2.png",
 		"name": "SBS Golf2",
 		"title": "SBS Golf2",
-		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMjQsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMDNjMWNjNTEtODQ3Yi00YjIyLWJlNzktMTM1ZDM0ZjFjZWNlIiwiaWF0IjoxNzk4ODMwMDI0fQ.mlrZmDMyOOWKIgMqmjF4QV_BsEofjUoSsRkSLZ2uISI"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MjQsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiOWZkYmM0MzgtYmIxNS00N2Q1LThlM2YtM2VlMGI5MzcwOTA1IiwiaWF0IjoxNzk4ODQ0NDI0fQ.tpYYB1lNVLLKjT9Yt0kWNfMIbJHxzyAkiMJScFAEbzo"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS스포츠.png",
 		"name": "SBS스포츠",
 		"title": "SBS스포츠",
-		"uris": ["https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzM2NTcsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3N2Y3ZTBlNS0xNWQ5LTQzY2YtYTYyNi1mOTBiOTgzYjk5NTUiLCJpYXQiOjE3OTg4MjY0NTd9.5t-ln5PRZroEyW9TZZYnzADmf4rT-PNYMN-6Khan6X4"]
+		"uris": ["https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NDQ0MTgsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2NDk0YWM2ZS02MGUzLTQ1MjMtYjkwNC0zNTcyMWE4MWUzNTIiLCJpYXQiOjE3OTg4MzcyMTh9.oiFpshVRSnYu7BvHK5-ZSSoVAmvK2qxrYgRIbHF2v7s"]
 	},
 	{
 		"group": "한국-지상파",
 		"logo": "https://test.760515.xyz/logo/SBS Biz.png",
 		"name": "SBS Biz",
 		"title": "SBS Biz",
-		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4MzcyMDgsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5NGI2N2NkZi03NTVlLTQ3ZTAtODIzOS00ODQyNWYyNDA4YTUiLCJpYXQiOjE3OTg4MzAwMDh9.wdBJVGJuaMZlw1NjpzAM5pn6-04EqyZ2Ggnf4lluoE4"]
+		"uris": ["https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg4NTE2MDgsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIwYTIxYWU0ZS02NzllLTRiY2QtOTZkNS05ZWM1OTJhZjk5OTAiLCJpYXQiOjE3OTg4NDQ0MDh9.135pqhn-yERy9zQuFLeOakPOMaOqxlVHJLTWN2JodUY"]
 	},
 	{
 		"group": "한국-지상파",
